@@ -1,0 +1,19 @@
+{
+  "name": "premium-ngo-template",
+  "version": "1.0.0",
+  "description": "Premium minimal white layout for NGO website",
+  "main": "index.html",
+  "scripts": {
+    "dev": "npx live-server --port=3000 --open=/index.html",
+    "start": "npx live-server --port=3000 --open=/index.html"
+  },
+  "keywords": [
+    "ngo",
+    "template",
+    "premium",
+    "minimal"
+  ],
+  "author": "",
+  "license": "MIT"
+}
+
